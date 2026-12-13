@@ -1,3 +1,4 @@
+#important
 def solveNQueens(n):
     result = []
     board = [["."] * n for _ in range(n)]
