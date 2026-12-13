@@ -1,3 +1,4 @@
+#array
 def maxProfit(prices):
     min_price = float('inf')
     profit = 0
@@ -9,3 +10,4 @@ def maxProfit(prices):
     return profit
 
 print(maxProfit([7, 1, 5, 3, 6, 4]))
+
