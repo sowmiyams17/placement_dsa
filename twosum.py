@@ -1,3 +1,4 @@
+#use either hashmap or this method
 def twoSum(nums, target):
     seen = {}
 
