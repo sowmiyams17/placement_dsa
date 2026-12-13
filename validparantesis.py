@@ -1,3 +1,4 @@
+#GO THROUGH THIS THOROUGHLY
 def isValid(s):
     stack = []
     pairs = {')': '(', '}': '{', ']': '['}
@@ -12,3 +13,4 @@ def isValid(s):
     return len(stack) == 0
 
 print(isValid("({[]})"))
+
