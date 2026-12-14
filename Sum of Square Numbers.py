@@ -1,3 +1,6 @@
+MEDIUM PROBLEM
+_________________
+
 class Solution:
     def judgeSquareSum(self, c: int) -> bool:
         left = 0
