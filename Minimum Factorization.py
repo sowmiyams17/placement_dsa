@@ -1,3 +1,5 @@
+#MEDIUM SUM
+
 class Solution:
     def smallestFactorization(self, num: int) -> int:
         if num < 10:
